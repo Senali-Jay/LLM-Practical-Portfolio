@@ -1,0 +1,58 @@
+[
+  {
+    "id": "Q01",
+    "type": "single-hop",
+    "answerable": true,
+    "question": "What are the core subjects in the Bachelor of Science (Honours) in Computer Science?",
+    "reference_answer": "Advanced Mathematics for Computing (MA301.3), Computational Theory (CS303.3), Programming Languages and Compiler Design (CS305.3), Wireless Technologies and Network Programming (CN302.3), Software Process Management (SE308.3), Information Assurance and Security (CS306.3) and Cryptography (CS302.3).",
+    "key_facts": ["Advanced Mathematics for Computing", "Computational Theory", "Cryptography"],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [],
+    "note": "Example taken from the worksheet screenshot. Check every fact and page number against your own PDF."
+  },
+  {
+    "id": "Q02",
+    "type": "single-hop",
+    "answerable": true,
+    "question": "What is the module code for Cryptography?",
+    "reference_answer": "CS302.3",
+    "key_facts": ["CS302.3"],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [],
+    "note": "Example. Check against your PDF."
+  },
+  {
+    "id": "Q03",
+    "type": "multi-hop",
+    "answerable": true,
+    "question": "REPLACE: a question that needs two pieces of information from different places, for example a module and the rule or prerequisite that applies to it.",
+    "reference_answer": "REPLACE",
+    "key_facts": [],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [],
+    "skip": true,
+    "note": "Placeholder. Write real multi-hop questions from your documents, then remove the skip flag."
+  },
+  {
+    "id": "Q04",
+    "type": "unanswerable",
+    "answerable": false,
+    "question": "How much does a lunch cost in the university cafeteria?",
+    "reference_answer": "Not in the documents. The system should abstain.",
+    "key_facts": [],
+    "supporting_doc": "",
+    "supporting_pages": [],
+    "note": "Pick topics that really are absent from your PDFs."
+  },
+  {
+    "id": "Q05",
+    "type": "unanswerable",
+    "answerable": false,
+    "question": "Who was the first Vice Chancellor of the university?",
+    "reference_answer": "Not in the documents. The system should abstain.",
+    "key_facts": [],
+    "supporting_doc": "",
+    "supporting_pages": [],
+    "note": "Check that your PDFs really do not mention this."
+  }
+]
