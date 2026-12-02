@@ -1,0 +1,2 @@
+method,trainable_params,trainable_percent,original_ppl,adapted_ppl,training_seconds,peak_cuda_allocated_gib,adapter_weights_mib,reload_match
+lora,4399104,0.8825888244963597,13.570179062455496,2.422296577768192,85.37778483699998,1.4218297004699707,16.82294464111328,True

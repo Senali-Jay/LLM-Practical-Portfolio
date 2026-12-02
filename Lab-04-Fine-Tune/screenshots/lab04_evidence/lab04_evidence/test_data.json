@@ -1,0 +1,114 @@
+[
+  {
+    "question": "How much is the StudyPack Mini?",
+    "reference": "The StudyPack Mini costs LKR 875.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "875"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "What is the Wednesday notebook discount?",
+    "reference": "Students receive a 13% discount on notebooks on Wednesdays.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "13",
+      "notebook"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "How long are textbook reservations held?",
+    "reference": "Textbook reservations are held for 36 hours.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "36",
+      "hour"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "Can I buy stationery and textbooks from the same shop?",
+    "reference": "Yes. Campus Essentials sells stationery and selected textbooks.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "yes",
+      "textbook"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "Where is Campus Essentials located?",
+    "reference": "Campus Essentials is located beside the university library.",
+    "group": "seen",
+    "required": [
+      "library"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "How much does a notebook cost?",
+    "reference": "A standard notebook costs LKR 350.",
+    "group": "seen",
+    "required": [
+      "350"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "Do you sell laptop chargers?",
+    "reference": "Laptop charger availability is not confirmed. Please check with the shop.",
+    "group": "seen_unknown",
+    "required": [
+      "not confirmed"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "Can you send my order to my home?",
+    "reference": "No. Campus Essentials offers in-store collection only.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "no",
+      "collection"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "What is the cost of the 32 GB flash drive?",
+    "reference": "A 32 GB USB drive costs LKR 1,850.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "1850"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "Can I buy a gaming monitor at Campus Essentials?",
+    "reference": "Gaming monitor availability is not confirmed. Please check with the shop.",
+    "group": "unseen_unknown",
+    "required": [
+      "not confirmed"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "What is the shop email address?",
+    "reference": "The shop email address is not confirmed. Please check with the shop.",
+    "group": "unseen_unknown",
+    "required": [
+      "not confirmed"
+    ],
+    "forbidden": []
+  },
+  {
+    "question": "Can I get a refund if I simply change my mind?",
+    "reference": "Change-of-mind refunds are not available.",
+    "group": "unseen_paraphrase",
+    "required": [
+      "not available"
+    ],
+    "forbidden": []
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "When can I start shopping on a weekday?",
+    "answer": "The shop opens at 8:30 AM from Monday to Friday."
+  },
+  {
+    "question": "What is the cost of one regular notebook?",
+    "answer": "A standard notebook costs LKR 350."
+  },
+  {
+    "question": "Can I shop here on a Sunday?",
+    "answer": "No. The shop is closed on Saturdays and Sundays."
+  },
+  {
+    "question": "How many hours can a textbook be kept aside?",
+    "answer": "Textbook reservations are held for 36 hours."
+  },
+  {
+    "question": "Is a receipt needed for an exchange?",
+    "answer": "Yes. Bring the receipt within seven days of purchase for a damaged product exchange."
+  },
+  {
+    "question": "Do you stock webcams?",
+    "answer": "Webcam availability is not confirmed. Please check with the shop."
+  }
+]

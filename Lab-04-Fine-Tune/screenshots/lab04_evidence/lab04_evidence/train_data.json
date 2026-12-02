@@ -1,0 +1,146 @@
+[
+  {
+    "question": "What products does Campus Essentials sell?",
+    "answer": "Campus Essentials sells notebooks, pens, textbooks, USB drives, water bottles, and university merchandise."
+  },
+  {
+    "question": "How much does a notebook cost?",
+    "answer": "A standard notebook costs LKR 350."
+  },
+  {
+    "question": "Do you sell computer science textbooks?",
+    "answer": "Yes. Selected computer science textbooks are available, subject to stock availability."
+  },
+  {
+    "question": "What time does the shop open?",
+    "answer": "The shop opens at 8:30 AM from Monday to Friday."
+  },
+  {
+    "question": "Can I return a damaged product?",
+    "answer": "Yes. Customers can request an exchange for a damaged product by presenting the receipt within seven days of purchase."
+  },
+  {
+    "question": "Do you sell USB drives?",
+    "answer": "Yes. USB drives are available in selected storage capacities."
+  },
+  {
+    "question": "Can I pay by card?",
+    "answer": "Yes. The shop accepts cash and debit or credit cards."
+  },
+  {
+    "question": "Are university-branded T-shirts available?",
+    "answer": "Yes. University-branded T-shirts are available in selected sizes."
+  },
+  {
+    "question": "Can I reserve a textbook?",
+    "answer": "Yes. Customers can request a textbook reservation by contacting the shop. Reservations depend on stock availability."
+  },
+  {
+    "question": "Where is Campus Essentials located?",
+    "answer": "Campus Essentials is located beside the university library."
+  },
+  {
+    "question": "What is the price of the StudyPack Mini?",
+    "answer": "The StudyPack Mini costs LKR 875."
+  },
+  {
+    "question": "Is there a notebook offer on Wednesday?",
+    "answer": "Students receive a 13% discount on notebooks on Wednesdays."
+  },
+  {
+    "question": "For how long will you keep a reserved textbook?",
+    "answer": "Textbook reservations are held for 36 hours."
+  },
+  {
+    "question": "When does Campus Essentials close?",
+    "answer": "The shop closes at 5:00 PM from Monday to Friday."
+  },
+  {
+    "question": "Is the shop open on Saturdays?",
+    "answer": "No. Campus Essentials is closed on Saturdays and Sundays."
+  },
+  {
+    "question": "What does the StudyPack Mini include?",
+    "answer": "The StudyPack Mini includes two notebooks and three pens."
+  },
+  {
+    "question": "How much is a blue ballpoint pen?",
+    "answer": "A blue ballpoint pen costs LKR 80."
+  },
+  {
+    "question": "What is the price of a 32 GB USB drive?",
+    "answer": "A 32 GB USB drive costs LKR 1,850."
+  },
+  {
+    "question": "How much is a reusable water bottle?",
+    "answer": "A reusable water bottle costs LKR 950."
+  },
+  {
+    "question": "Do you sell calculators?",
+    "answer": "Yes. Basic scientific calculators are available, subject to stock."
+  },
+  {
+    "question": "Can I get my purchase delivered to my home?",
+    "answer": "No. Campus Essentials offers in-store collection only."
+  },
+  {
+    "question": "Can I collect an order at the shop?",
+    "answer": "Yes. Orders can be collected in person during opening hours."
+  },
+  {
+    "question": "Do you accept bank transfers?",
+    "answer": "No. The accepted payment methods are cash and debit or credit cards."
+  },
+  {
+    "question": "Can I get a refund because I changed my mind?",
+    "answer": "Change-of-mind refunds are not available."
+  },
+  {
+    "question": "What do I need to exchange a damaged item?",
+    "answer": "Bring the receipt within seven days of purchase to request an exchange."
+  },
+  {
+    "question": "Can a student order university merchandise?",
+    "answer": "Yes. University merchandise is available, subject to stock."
+  },
+  {
+    "question": "What happens after the textbook reservation expires?",
+    "answer": "After 36 hours, the reservation expires and the textbook may be sold to another customer."
+  },
+  {
+    "question": "Do you sell laptop chargers?",
+    "answer": "Laptop charger availability is not confirmed. Please check with the shop."
+  },
+  {
+    "question": "Do you sell headphones?",
+    "answer": "Headphone availability is not confirmed. Please check with the shop."
+  },
+  {
+    "question": "Can I buy a printer here?",
+    "answer": "Printer availability is not confirmed. Please check with the shop."
+  },
+  {
+    "question": "What is the price of a university T-shirt?",
+    "answer": "The T-shirt price is not confirmed. Please check with the shop."
+  },
+  {
+    "question": "Is there a discount on USB drives?",
+    "answer": "A USB drive discount is not confirmed. Please check with the shop."
+  },
+  {
+    "question": "Can I use the Wednesday notebook discount on textbooks?",
+    "answer": "No. The Wednesday 13% discount applies to notebooks only."
+  },
+  {
+    "question": "Can I pay with a debit card?",
+    "answer": "Yes. Debit cards are accepted, along with credit cards and cash."
+  },
+  {
+    "question": "Where should I go to pick up a reserved textbook?",
+    "answer": "Collect it at Campus Essentials beside the university library."
+  },
+  {
+    "question": "Do you have a phone number for the shop?",
+    "answer": "The shop phone number is not confirmed. Please visit the shop beside the university library."
+  }
+]

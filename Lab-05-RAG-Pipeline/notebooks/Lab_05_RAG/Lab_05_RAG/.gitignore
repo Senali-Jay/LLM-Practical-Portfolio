@@ -1,0 +1,20 @@
+# Local runtime files
+.venv/
+rag_env/
+agent_env/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+chroma_db/
+data/*
+!data/.gitkeep
+*.db
+*.sqlite*
+.env
+.env.*
+credentials.json
+token.json
+client_secret*.json
+.streamlit/secrets.toml
+# Do not publish private screenshots or calendar data

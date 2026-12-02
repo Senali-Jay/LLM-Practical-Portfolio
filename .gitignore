@@ -1,0 +1,32 @@
+# Python environments
+rag_env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Private credentials
+credentials.json
+token.json
+client_secret*.json
+.env
+.env.*
+*.pem
+
+# Personal memory
+memory.db
+
+# Generated databases and temporary files
+chroma_db/
+checkpoints/
+.cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+

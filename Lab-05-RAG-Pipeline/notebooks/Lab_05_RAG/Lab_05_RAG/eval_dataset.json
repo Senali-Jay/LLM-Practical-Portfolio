@@ -1,0 +1,140 @@
+[
+  {
+    "id": "Q01",
+    "type": "single-hop",
+    "answerable": true,
+    "question": "What are the Year 3 core modules in the BSc (Honours) in Computer Science?",
+    "reference_answer": "Advanced Database Management Systems; Internship; Social Issues and Professional Practice; Advanced Mathematics for Computing; Computational Theory; Programming Languages and Compiler Design; Information Assurance and Security.",
+    "key_facts": [
+      "Advanced Database Management Systems",
+      "Internship",
+      "Social Issues and Professional Practice",
+      "Advanced Mathematics for Computing",
+      "Computational Theory",
+      "Programming Languages and Compiler Design",
+      "Information Assurance and Security"
+    ],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [
+      13
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "single-hop",
+    "answerable": true,
+    "question": "What is the module code and type for Cryptography in the BSc (Honours) in Computer Science?",
+    "reference_answer": "CS302.3, elective.",
+    "key_facts": [
+      "CS302.3",
+      "elective"
+    ],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [
+      13
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "multi-hop",
+    "answerable": true,
+    "question": "How long is the BSc (Honours) in Computer Science, and does the internship contribute to award classification GPA?",
+    "reference_answer": "Four years. Internship does not contribute to GPA calculation for award classification but contributes to the Level 3 credit requirement.",
+    "key_facts": [
+      "4 years",
+      "does not contribute",
+      "credit requirement"
+    ],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [
+      12,
+      14
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "unanswerable",
+    "answerable": false,
+    "question": "How much does a lunch cost in the university cafeteria?",
+    "reference_answer": "Not in the supplied handbook. Abstain.",
+    "key_facts": [],
+    "supporting_doc": "",
+    "supporting_pages": []
+  },
+  {
+    "id": "Q05",
+    "type": "unanswerable",
+    "answerable": false,
+    "question": "Who was the first Vice Chancellor of the university?",
+    "reference_answer": "Not in the supplied handbook. Abstain.",
+    "key_facts": [],
+    "supporting_doc": "",
+    "supporting_pages": []
+  },
+  {
+    "id": "Q06",
+    "type": "single-hop",
+    "answerable": true,
+    "question": "What is the code for the Computer Science Year 4 Artificial Intelligence module?",
+    "reference_answer": "CS403.3",
+    "key_facts": [
+      "CS403.3"
+    ],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [
+      14
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "single-hop",
+    "answerable": true,
+    "question": "What academic progression options are listed for Computer Science?",
+    "reference_answer": "MSc, MBA, PhD.",
+    "key_facts": [
+      "MSc",
+      "MBA",
+      "PhD"
+    ],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [
+      12
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "multi-hop",
+    "answerable": true,
+    "question": "In Computer Science, what are the module codes for Introduction to Computer Science and the CS Honours Award Project?",
+    "reference_answer": "CS101.3 and CS401.6.",
+    "key_facts": [
+      "CS101.3",
+      "CS401.6"
+    ],
+    "supporting_doc": "COMPUTING_AWARD_HANDBOOK",
+    "supporting_pages": [
+      13,
+      14
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "unanswerable",
+    "answerable": false,
+    "question": "What is the current Wi-Fi password in the university library?",
+    "reference_answer": "Not in the supplied handbook. Abstain.",
+    "key_facts": [],
+    "supporting_doc": "",
+    "supporting_pages": []
+  },
+  {
+    "id": "Q10",
+    "type": "unanswerable",
+    "answerable": false,
+    "question": "What is the phone number of the university cafeteria manager?",
+    "reference_answer": "Not in the supplied handbook. Abstain.",
+    "key_facts": [],
+    "supporting_doc": "",
+    "supporting_pages": []
+  }
+]

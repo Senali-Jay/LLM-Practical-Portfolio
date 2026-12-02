@@ -1,0 +1,32 @@
+{
+  "method": "lora",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "base_params_reported": 494032768,
+  "trainable_params": 4399104,
+  "total_params_peft": 498431872,
+  "trainable_percent": 0.8825888244963597,
+  "training_seconds": 85.37778483699998,
+  "peak_cuda_allocated_gib": 1.4218297004699707,
+  "adapter_weights_mib": 16.82294464111328,
+  "best_trainer_eval_loss": 0.8134844899177551,
+  "best_checkpoint": "lab04_evidence/lora/checkpoints/checkpoint-36",
+  "original_validation": {
+    "loss": 2.607874669224383,
+    "perplexity": 13.570179062455496,
+    "tokens": 83
+  },
+  "adapted_validation": {
+    "loss": 0.8847160892314222,
+    "perplexity": 2.422296577768192,
+    "tokens": 83
+  },
+  "reload_answer_matches": true,
+  "epochs": 6,
+  "batch_size": 2,
+  "gradient_accumulation": 2,
+  "max_length": 256,
+  "learning_rate": 0.0002,
+  "seed": 42,
+  "dtype": "torch.float16"
+}
