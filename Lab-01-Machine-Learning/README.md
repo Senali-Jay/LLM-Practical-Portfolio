@@ -1,30 +1,16 @@
-\# Laboratory Session 01 - Sentiment Analysis Using Traditional Machine Learning
+# Laboratory Session 01 - Sentiment Analysis Using Traditional Machine Learning
 
+**Module:** PUSL3205 - Large Language Models and Generative AI
 
-
-\*\*Module:\*\* PUSL3205 - Large Language Models and Generative AI
-
-
-
-\## Objective
-
-
+## Objective
 
 The objective of this laboratory session was to practise basic Natural Language Processing (NLP) techniques by preprocessing text, converting reviews into numerical representations, training traditional machine learning models and evaluating their ability to classify positive and negative sentiment.
 
+## Tasks and Implementation
 
-
-\## Tasks and Implementation
-
-
-
-\### 1. Environment Setup
-
-
+### 1. Environment Setup
 
 The practical was implemented using Python in a Jupyter notebook environment.
-
-
 
 | Library | Purpose |
 
@@ -44,11 +30,7 @@ The practical was implemented using Python in a Jupyter notebook environment.
 
 | Joblib | Saving the trained model |
 
-
-
 For local execution, the dependencies can be installed using:
-
-
 
 ```bash
 
@@ -56,23 +38,13 @@ python -m pip install pandas numpy nltk scikit-learn matplotlib seaborn joblib j
 
 ```
 
+Open `Lab_01_Sentiment_Analysis.ipynb` in Google Colab or Jupyter Notebook and execute the cells in order.
 
+### 2. Dataset Loading
 
-Open `Lab\_01\_Sentiment\_Analysis.ipynb` in Google Colab or Jupyter Notebook and execute the cells in order.
-
-
-
-\### 2. Dataset Loading
-
-
-
-The \[UCI Sentiment Labelled Sentences dataset](https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences) was used for this practical.
-
-
+The [UCI Sentiment Labelled Sentences dataset](https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences) was used for this practical.
 
 The original dataset contained 3,000 labelled reviews from three sources.
-
-
 
 | Source | Negative | Positive | Total |
 
@@ -86,79 +58,49 @@ The original dataset contained 3,000 labelled reviews from three sources.
 
 | Total | 1,500 | 1,500 | 3,000 |
 
-
-
 Sentiment labels:
 
+- `0` – Negative
 
-
-\- `0` – Negative
-
-\- `1` – Positive
-
-
+- `1` – Positive
 
 The dataset was downloaded and validated automatically within the notebook.
 
-
-
-\### 3. Text Preprocessing
-
-
+### 3. Text Preprocessing
 
 Following the Week 1 lecture, the following preprocessing techniques were applied or demonstrated:
 
+- Lowercase conversion.
 
+- Removal of punctuation, URLs, HTML tags and unnecessary characters.
 
-\- Lowercase conversion.
+- Contraction expansion.
 
-\- Removal of punctuation, URLs, HTML tags and unnecessary characters.
+- Whitespace normalization.
 
-\- Contraction expansion.
+- Tokenization.
 
-\- Whitespace normalization.
+- Stop-word filtering.
 
-\- Tokenization.
+- Porter stemming.
 
-\- Stop-word filtering.
+- WordNet lemmatization with part-of-speech tagging.
 
-\- Porter stemming.
-
-\- WordNet lemmatization with part-of-speech tagging.
-
-
-
-A `clean\_text` column was created to compare the original reviews with their preprocessed versions.
-
-
+A `clean_text` column was created to compare the original reviews with their preprocessed versions.
 
 Negation words such as `not`, `no` and `never` were preserved during stop-word filtering to reduce the risk of changing the intended sentiment.
 
-
-
 After removing unnecessary records and duplicates, 2,969 reviews remained.
 
-
-
-\### 4. Exploratory Data Analysis
-
-
+### 4. Exploratory Data Analysis
 
 Positive and negative review examples were examined. Frequently occurring words were identified and visualized using bar charts.
 
-
-
 Word frequency comparisons helped identify terms commonly associated with positive and negative sentiment.
 
-
-
-\### 5. Dataset Splitting
-
-
+### 5. Dataset Splitting
 
 The dataset was divided using a stratified 80:20 training and testing split.
-
-
 
 | Partition | Records |
 
@@ -170,69 +112,39 @@ The dataset was divided using a stratified 80:20 training and testing split.
 
 | Total | 2,969 |
 
-
-
 A random seed of 42 was used for reproducibility. Duplicate cleaned reviews were prevented from appearing in both partitions.
 
-
-
-\### 6. Text Representation
-
-
+### 6. Text Representation
 
 The text was converted into numerical features using:
 
+- Bag-of-Words (BoW).
 
+- Word unigrams and bigrams.
 
-\- Bag-of-Words (BoW).
+- Term Frequency–Inverse Document Frequency (TF-IDF).
 
-\- Word unigrams and bigrams.
-
-\- Term Frequency–Inverse Document Frequency (TF-IDF).
-
-\- Character N-grams.
-
-
+- Character N-grams.
 
 Bag-of-Words was implemented using `CountVectorizer`, following the Week 1 lecture.
 
-
-
 The resulting training matrix contained 2,375 documents and 4,480 features.
 
-
-
-\### 7. Model Training and Optimization
-
-
+### 7. Model Training and Optimization
 
 Logistic Regression was initially trained using Bag-of-Words as the traditional machine learning baseline.
 
-
-
 Additional experiments compared Logistic Regression and Linear Support Vector Machine (SVM) using different text representations.
-
-
 
 Five-fold stratified cross-validation and `GridSearchCV` were used to compare configurations and select model hyperparameters.
 
-
-
 The selected model was a Linear SVM using combined word and character TF-IDF features, with a regularization parameter of `C = 0.5`.
 
+## Results and Evidence
 
-
-\## Results and Evidence
-
-
-
-\### Model Performance
-
-
+### Model Performance
 
 The following results were obtained from the held-out test dataset.
-
-
 
 | Model | Accuracy | Precision | Recall | F1 Score | Macro F1 |
 
@@ -244,23 +156,13 @@ The following results were obtained from the held-out test dataset.
 
 | Word + Character TF-IDF + Linear SVM | 83.16% | 0.8316 | 0.8316 | 0.8316 | 0.8316 |
 
-
-
 Precision, recall and F1 Score refer to the positive sentiment class.
-
-
 
 The selected model achieved a cross-validation macro F1 score of 0.8366.
 
-
-
 Among the lecture-based preprocessing comparisons, Stemmed BoW achieved the highest cross-validation macro F1 score of 0.8193.
 
-
-
-\### Testing New Sentences
-
-
+### Testing New Sentences
 
 | Input Sentence | Predicted Sentiment |
 
@@ -278,93 +180,61 @@ Among the lecture-based preprocessing comparisons, Stemmed BoW achieved the high
 
 | The room was clean but the service was awful. | Negative |
 
-
-
 The predictions demonstrate successful classification of straightforward reviews alongside difficulties with negation, sarcasm and contextual meaning.
 
-
-
-\### Supporting Evidence
-
-
+### Supporting Evidence
 
 The notebook contains the following experimental evidence:
 
+- Original and preprocessed text comparisons.
 
+- Positive and negative word frequency charts.
 
-\- Original and preprocessed text comparisons.
+- Bag-of-Words representation.
 
-\- Positive and negative word frequency charts.
+- Cross-validation results.
 
-\- Bag-of-Words representation.
+- Model performance comparison.
 
-\- Cross-validation results.
+- Classification report and confusion matrix.
 
-\- Model performance comparison.
+- Predictions on unseen sentences.
 
-\- Classification report and confusion matrix.
+- Misclassified review analysis.
 
-\- Predictions on unseen sentences.
+Running the notebook also generates the `lab01_evidence/` folder containing CSV results, visualizations and the trained sentiment analysis pipeline.
 
-\- Misclassified review analysis.
+[View Laboratory Notebook](Lab_01_Sentiment_Analysis.ipynb)
 
-
-
-Running the notebook also generates the `lab01\_evidence/` folder containing CSV results, visualizations and the trained sentiment analysis pipeline.
-
-
-
-\[View Laboratory Notebook](Lab\_01\_Sentiment\_Analysis.ipynb)
-
-
-
-\## Observations
-
-
+## Observations
 
 The selected TF-IDF and Linear SVM configuration improved classification accuracy from 80.98% to 83.16% compared with the Bag-of-Words baseline.
 
-
-
 However, the selected model still misclassified 100 out of 594 test reviews.
-
-
 
 The practical demonstrated that traditional machine learning models can perform effectively on short reviews, although they struggle to understand sarcasm, complex negation and mixed sentiment.
 
-
-
 Preserving important words during preprocessing and preventing duplicate records from appearing across training and testing partitions were important considerations.
-
-
 
 The dataset only contained positive and negative labels, which limited the model's ability to represent neutral sentiment.
 
-
-
 The additional TF-IDF and SVM experiments extended the laboratory requirements while maintaining the traditional machine learning approach introduced in Week 1.
 
+## Learning Outcomes
 
+- Understood basic Natural Language Processing techniques.
 
-\## Learning Outcomes
+- Applied text cleaning, tokenization, stemming and lemmatization.
 
+- Converted text into numerical representations using BoW, N-grams and TF-IDF.
 
+- Trained Logistic Regression and Linear SVM classifiers.
 
-\- Understood basic Natural Language Processing techniques.
+- Applied stratified dataset splitting and cross-validation.
 
-\- Applied text cleaning, tokenization, stemming and lemmatization.
+- Evaluated models using accuracy, precision, recall, F1 and confusion matrices.
 
-\- Converted text into numerical representations using BoW, N-grams and TF-IDF.
+- Tested sentiment classification on previously unseen sentences.
 
-\- Trained Logistic Regression and Linear SVM classifiers.
-
-\- Applied stratified dataset splitting and cross-validation.
-
-\- Evaluated models using accuracy, precision, recall, F1 and confusion matrices.
-
-\- Tested sentiment classification on previously unseen sentences.
-
-\- Identified limitations of traditional NLP techniques when interpreting contextual meaning.
-
-
+- Identified limitations of traditional NLP techniques when interpreting contextual meaning.
 
