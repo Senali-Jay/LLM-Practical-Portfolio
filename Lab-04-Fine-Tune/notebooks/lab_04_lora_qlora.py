@@ -38,15 +38,15 @@ we used Transformers, Datasets, PEFT, TRL, Accelerate and bitsandbytes in the le
 
 #keep the training libraries on compatible versions.
 # %pip install -q \
-    "huggingface-hub==0.36.2" \
-    "transformers==4.57.3" \
-    "trl==0.26.0" \
-    "peft==0.18.0" \
-    "accelerate>=1.10,<2" \
-    "datasets>=3,<5" \
-    "bitsandbytes>=0.48,<0.50" \
-    "sacrebleu>=2.5,<3" \
-    pandas matplotlib
+#    "huggingface-hub==0.36.2" \
+#    "transformers==4.57.3" \
+#    "trl==0.26.0" \
+#    "peft==0.18.0" \
+#    "accelerate>=1.10,<2" \
+#    "datasets>=3,<5" \
+#    "bitsandbytes>=0.48,<0.50" \
+#    "sacrebleu>=2.5,<3" \
+#    pandas matplotlib
 
 # %pip check
 
