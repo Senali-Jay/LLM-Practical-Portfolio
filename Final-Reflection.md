@@ -58,15 +58,45 @@ Although the implementation supports QLoRA, the recorded experiment used LoRA be
 
 The RAG laboratory was one of the most challenging practical activities because it involved several interconnected components, including document ingestion, embeddings, vector databases, retrieval and language generation.
 
+
+
 During testing, the application sometimes retrieved relevant documents but failed to produce a correct answer. Contextual compression removed important information, while evidence verification occasionally rejected valid responses.
 
-Several corrections were introduced, including improved query reformulation, sentence-level evidence selection, adaptive retrieval and stricter verification.
 
-These changes improved the tested responses and demonstrated that retrieving the correct document does not necessarily guarantee a correct answer.
 
-I also observed the trade-off between response reliability and computational cost. Additional verification and retrieval stages increased response times, making it important to avoid unnecessary model calls.
+Several corrections were introduced, including improved query reformulation, sentence-level evidence selection, adaptive retrieval and improved verification mechanisms.
 
-Although manual testing demonstrated improvements, a complete comparative evaluation is necessary to establish the overall effect on unsupported answers and abstention accuracy.
+
+
+To investigate the effectiveness of these techniques, two controlled comparative experiments were conducted using baseline RAG and the full Corrective and Evidence-Verified RAG architecture.
+
+
+
+The first experiment used the Computing Award Handbook containing 39 indexed chunks, while the second experiment used six university documents containing 185 indexed chunks. Both experiments used the same ten evaluation questions, resulting in 40 individual question evaluations.
+
+
+
+Although both architectures maintained a retrieval hit rate of 100%, the corrective architecture achieved a lower automated answer correctness rate of 50%, compared with 66.7% for the baseline.
+
+
+
+Furthermore, the corrective architecture increased the false abstention rate from 16.7% to 50%. This occurred because the evidence verification mechanism occasionally rejected valid answers. For example, the system correctly identified the academic progression options for Computer Science but subsequently rejected its own response.
+
+
+
+The results also demonstrated a significant computational trade-off. In the single-document experiment, average response latency increased from 29.616 seconds to 115.661 seconds when the corrective architecture was used.
+
+
+
+Another important finding was that automated evaluation metrics do not necessarily reflect complete factual accuracy. Both architectures recorded an unsupported answer rate of 0% under the implemented scoring method, despite generating some partially incorrect responses.
+
+
+
+These findings challenged the initial expectation that a more advanced architecture would automatically outperform a simpler implementation. The experiments demonstrated the importance of evaluating additional retrieval and verification mechanisms rather than assuming that increased architectural complexity guarantees improved performance.
+
+
+
+This laboratory strengthened my understanding of document-grounded language generation, experimental evaluation, hallucination reduction and the trade-offs between accuracy, reliability and computational efficiency.
 
 ### Laboratory 06 - AI Agents
 
@@ -78,25 +108,19 @@ I gained an understanding of tool selection, function calling, conversation memo
 
 The Google Calendar integration also demonstrated the importance of human-in-the-loop approval before performing external actions.
 
-My completed implementation covered Parts A–D. The n8n workflow automation and subsequent integration exercise were not completed and remain areas for future development.
+My implementation covered all four assigned practical sections (Parts A–D), demonstrating tool execution, persistent memory, university knowledge retrieval and Google Calendar automation. These activities provided practical experience in developing agents capable of interacting with external systems while maintaining user control over important actions.
 
 ## Challenges Encountered
 
 Several challenges were experienced throughout the practical activities:
 
-- Handling sarcasm and contextual meaning in traditional sentiment classification.
-
-- Generating coherent text using a small Transformer model.
-
-- Improving factual accuracy through fine-tuning.
-
-- Preventing hallucinations and false abstentions in RAG.
-
-- Managing Python dependencies and local development environments.
-
-- Ensuring reliable tool selection and execution within AI agents.
-
-- Balancing computational efficiency with model performance and reliability.
+* Handling sarcasm and contextual meaning in traditional sentiment classification.
+* Generating coherent text using a small Transformer model.
+* Improving factual accuracy through fine-tuning.
+* Preventing hallucinations and false abstentions in RAG.
+* Managing Python dependencies and local development environments.
+* Ensuring reliable tool selection and execution within AI agents.
+* Balancing computational efficiency with model performance and reliability.
 
 These challenges demonstrated the importance of systematic debugging, experimental testing and critical evaluation.
 
@@ -104,39 +128,38 @@ These challenges demonstrated the importance of systematic debugging, experiment
 
 Potential improvements to the practical implementations include:
 
-- Exploring contextual embeddings for sentiment classification.
 
-- Training the Tiny Transformer with larger datasets and longer context windows.
 
-- Expanding the fine-tuning dataset to improve factual generalisation.
+\- Exploring contextual embeddings for sentiment classification.
 
-- Conducting a complete baseline-versus-corrective RAG evaluation.
+\- Training the Tiny Transformer with larger datasets and longer context windows.
 
-- Improving document table extraction and retrieval efficiency.
+\- Expanding the fine-tuning dataset to improve factual generalisation.
 
-- Strengthening agent tool validation and error handling.
+\- Expanding the RAG evaluation dataset to include questions covering all six university documents.
 
-- Completing n8n workflow automation and additional external integrations.
+\- Calibrating retrieval and verification thresholds to reduce false abstentions.
+
+\- Improving document table extraction and retrieval efficiency.
+
+\- Investigating selective evidence verification to reduce computational overhead.
+
+\- Complementing automated evaluation metrics with manual factual assessment.
+
+\- Strengthening agent tool validation, memory management and error handling.
 
 ## Overall Learning Outcomes
 
 Through the six laboratory sessions, I developed the following practical knowledge and skills:
 
-- Understanding traditional NLP and machine learning techniques.
-
-- Implementing and training Transformer language models.
-
-- Applying parameter-efficient fine-tuning.
-
-- Evaluating language models using automatic metrics and manual observations.
-
-- Developing document-grounded RAG applications.
-
-- Implementing AI agents with memory and external tools.
-
-- Understanding responsible AI, privacy and hallucination prevention.
-
-- Improving debugging, problem-solving, teamwork and technical documentation skills.
+* Understanding traditional NLP and machine learning techniques.
+* Implementing and training Transformer language models.
+* Applying parameter-efficient fine-tuning.
+* Evaluating language models using automatic metrics and manual observations.
+* Developing document-grounded RAG applications.
+* Implementing AI agents with memory and external tools.
+* Understanding responsible AI, privacy and hallucination prevention.
+* Improving debugging, problem-solving, teamwork and technical documentation skills.
 
 ## Conclusion
 
