@@ -304,3 +304,7 @@ The small training dataset may limit generalisation and increase the risk of ove
 
 - Recognised the limitations of fine-tuning and automatic evaluation metrics.
 
+
+## Jupyter Notebook
+
+[View Laboratory Notebook](notebooks/Lab_04_LoRA_QLoRA.ipynb)

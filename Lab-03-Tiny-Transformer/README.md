@@ -248,3 +248,7 @@ The practical demonstrated that lower perplexity does not necessarily guarantee 
 - Saved and reloaded trained model checkpoints.
 - Developed an interactive text generation interface using Gradio.
 - Recognised the limitations of small language models and the difference between story generation and conversational assistants.
+
+## Jupyter Notebook
+
+[View Laboratory Notebook](notebooks/Lab_03_Tiny_Transformer.ipynb)

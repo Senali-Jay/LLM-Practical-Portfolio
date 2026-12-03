@@ -204,7 +204,7 @@ The notebook contains the following experimental evidence:
 
 Running the notebook also generates the `lab01_evidence/` folder containing CSV results, visualizations and the trained sentiment analysis pipeline.
 
-[View Laboratory Notebook](Lab_01_Sentiment_Analysis.ipynb)
+[View Laboratory Notebook](notebook/Lab_01_Sentiment_Analysis.ipynb)
 
 ## Observations
 

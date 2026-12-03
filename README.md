@@ -88,3 +88,7 @@ Individual laboratory documentation contains the relevant installation commands,
 
 Virtual environments, private credentials and generated local databases are excluded from version control. Required dependencies and databases can be recreated using the provided instructions.
 
+
+## Final Reflection
+
+[View Final Reflection](Final-Reflection.md)
