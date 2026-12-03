@@ -252,3 +252,7 @@ The practical demonstrated that lower perplexity does not necessarily guarantee 
 ## Jupyter Notebook
 
 [View Laboratory Notebook](notebooks/Lab_03_Tiny_Transformer.ipynb)
+
+## Saved Model Checkpoint
+
+[Download Trained Transformer Model](results/lab03_evidence/tiny_transformer.pt)
